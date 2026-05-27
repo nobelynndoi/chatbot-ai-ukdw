@@ -1,0 +1,4 @@
+rule_code,fact_name,operator,fact_value
+R001,semester,>=,7
+R001,ipk,>=,2.00
+R001,sks_lulus,>=,120

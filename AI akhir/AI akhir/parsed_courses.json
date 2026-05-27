@@ -1,0 +1,602 @@
+[
+    {
+        "code": "EL1133",
+        "raw_text": "English for Going Global 3 3 EGG",
+        "name": "English for Going Global",
+        "prereq": "3 3 EGG"
+    },
+    {
+        "code": "KE5012",
+        "raw_text": "Bahasa Korea 2 2 BhsKor 2.7.6 Mata Kuliah dan Persyaratannya Hubungan antara satu mata kuliah dengan mata kuliah yang lain digambarkan oleh mahasiswa maupun dosen wali sebagai acuan dalam menyusun rencana studi mahasis- wa.",
+        "name": "Bahasa Korea",
+        "prereq": "2 2 BhsKor 2.7.6 Mata Kuliah dan Persyaratannya Hubungan antara satu mata kuliah dengan mata kuliah yang lain digambarkan oleh mahasiswa maupun dosen wali sebagai acuan dalam menyusun rencana studi mahasis- wa."
+    },
+    {
+        "code": "MH1013",
+        "raw_text": "Pendidikan Agama Kristen -",
+        "name": "Pendidikan Agama Kristen",
+        "prereq": "-"
+    },
+    {
+        "code": "MH1033",
+        "raw_text": "Bahasa Indonesia -",
+        "name": "Bahasa Indonesia",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0203",
+        "raw_text": "InteraksiManusiadanKomputer -",
+        "name": "InteraksiManusiadanKomputer",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0012",
+        "raw_text": "Teknologi Komputer -",
+        "name": "Teknologi Komputer",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0021",
+        "raw_text": "Praktikum Teknologi Komputer Sedang ambil TeKom-TI0012 OR TeKom (cid:62) E",
+        "name": "Praktikum Teknologi Komputer",
+        "prereq": "Sedang ambil TeKom-TI0012 OR TeKom >= E"
+    },
+    {
+        "code": "TI0033",
+        "raw_text": "Matematika Teknik -",
+        "name": "Matematika Teknik",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0043",
+        "raw_text": "Logika Matematika -",
+        "name": "Logika Matematika",
+        "prereq": "-"
+    },
+    {
+        "code": "MH1083",
+        "raw_text": "Pendidikan Kewarganegaraan -",
+        "name": "Pendidikan Kewarganegaraan",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0052",
+        "raw_text": "Jaringan Komputer -",
+        "name": "Jaringan Komputer",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0061",
+        "raw_text": "Praktikum Jaringan Komputer Sedang ambil JarKom-TI0052 OR JarKom (cid:62) E",
+        "name": "Praktikum Jaringan Komputer",
+        "prereq": "Sedang ambil JarKom-TI0052 OR JarKom >= E"
+    },
+    {
+        "code": "TI0073",
+        "raw_text": "Algoritma dan Pemrograman -",
+        "name": "Algoritma dan Pemrograman",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0082",
+        "raw_text": "Praktikum Algoritma dan Pem- Sedang ambil AlPro-TI0073 OR rograman AlPro (cid:62) E",
+        "name": "Praktikum Algoritma dan Pem-",
+        "prereq": "Sedang ambil AlPro-TI0073 OR rograman AlPro >= E"
+    },
+    {
+        "code": "TI0093",
+        "raw_text": "Matematika Diskrit -",
+        "name": "rograman",
+        "prereq": "Matematika Diskrit -"
+    },
+    {
+        "code": "TI0103",
+        "raw_text": "Arsitektur dan Organisasi Kom- - puter 30",
+        "name": "Matematika Diskrit",
+        "prereq": "Arsitektur dan Organisasi Kom- - puter 30"
+    },
+    {
+        "code": "TI0113",
+        "raw_text": "Statistik -",
+        "name": "Statistik",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0133",
+        "raw_text": "Struktur Data AlPro (cid:62) D",
+        "name": "Struktur Data",
+        "prereq": "AlPro >= D"
+    },
+    {
+        "code": "TI0141",
+        "raw_text": "Praktikum Struktur Data Sedang ambil StrukDat-TI0133 OR StrukDat (cid:62) E",
+        "name": "Praktikum Struktur Data",
+        "prereq": "Sedang ambil StrukDat-TI0133 OR StrukDat >= E"
+    },
+    {
+        "code": "TI0153",
+        "raw_text": "Infrastruktur LAN JarKom-TI0052 (cid:62) D & (Belum pernah ambil RR-TIP093 OR RR-TIP093 (cid:54) E)",
+        "name": "Infrastruktur LAN",
+        "prereq": "JarKom-TI0052 >= D & (Belum pernah ambil RR-TIP093 OR RR-TIP093 <= E)"
+    },
+    {
+        "code": "TI0161",
+        "raw_text": "Praktikum Infrastruktur LAN SedangambilInLAN-TI0153OR InLAN (cid:62) E OR RS-TI0153 (cid:62) E",
+        "name": "Praktikum Infrastruktur LAN",
+        "prereq": "SedangambilInLAN-TI0153OR InLAN >= E OR RS-TI0153 >= E"
+    },
+    {
+        "code": "TI0173",
+        "raw_text": "Sistem Basis Data SKS tempuh (cid:62) 30",
+        "name": "Sistem Basis Data",
+        "prereq": "SKS tempuh >= 30"
+    },
+    {
+        "code": "TI0181",
+        "raw_text": "Praktikum Sistem Basis Data Sedang ambil SBD-TI0173 OR SBD (cid:62) E",
+        "name": "Praktikum Sistem Basis Data",
+        "prereq": "Sedang ambil SBD-TI0173 OR SBD >= E"
+    },
+    {
+        "code": "TI0193",
+        "raw_text": "Riset Operasi SKS tempuh (cid:62) 30",
+        "name": "Riset Operasi",
+        "prereq": "SKS tempuh >= 30"
+    },
+    {
+        "code": "TI0213",
+        "raw_text": "Sistem Operasi SKS tempuh (cid:62) 30",
+        "name": "Sistem Operasi",
+        "prereq": "SKS tempuh >= 30"
+    },
+    {
+        "code": "MH1073",
+        "raw_text": "Pendidikan Pancasila SKS Tempuh (cid:62) 40",
+        "name": "Pendidikan Pancasila",
+        "prereq": "SKS Tempuh >= 40"
+    },
+    {
+        "code": "TI0243",
+        "raw_text": "Pemrograman Web AlPro (cid:62) D & SBD (cid:62) D",
+        "name": "Pemrograman Web",
+        "prereq": "AlPro >= D & SBD >= D"
+    },
+    {
+        "code": "TI0251",
+        "raw_text": "Praktikum Pemrograman Web Sedang ambil ProgWeb-TI0243 OR ProgWeb-TI0243 (cid:62) E",
+        "name": "Praktikum Pemrograman Web",
+        "prereq": "Sedang ambil ProgWeb-TI0243 OR ProgWeb-TI0243 >= E"
+    },
+    {
+        "code": "TI0263",
+        "raw_text": "Kecerdasan Buatan SKS Tempuh (cid:62) 47",
+        "name": "Kecerdasan Buatan",
+        "prereq": "SKS Tempuh >= 47"
+    },
+    {
+        "code": "TI0273",
+        "raw_text": "Keamanan Komputer SKS Tempuh (cid:62) 47",
+        "name": "Keamanan Komputer",
+        "prereq": "SKS Tempuh >= 47"
+    },
+    {
+        "code": "TI0302",
+        "raw_text": "Etika Profesi Teknologi Informa- SKS Tempuh (cid:62) 47 si",
+        "name": "Etika Profesi Teknologi Informa-",
+        "prereq": "SKS Tempuh >= 47 si"
+    },
+    {
+        "code": "TI0373",
+        "raw_text": "Rekayasa Perangkat Lunak Ber- StrukDat (cid:62) D orientasi Obyek",
+        "name": "si",
+        "prereq": "Rekayasa Perangkat Lunak Ber- StrukDat >= D orienta Obyek"
+    },
+    {
+        "code": "TI0382",
+        "raw_text": "Praktikum Rekayasa Perangkat Sedang ambil RPL-BO-TI0373 Lunak Berorientasi Obyek OR RPL-BO-TI0373 (cid:62) E OR (RPL & PBO (cid:62) E)",
+        "name": "Rekayasa Perangkat Lunak Ber-",
+        "prereq": "Praktikum Rekayasa Perangkat Sedang ambil RPL-BO-TI0373 Lunak Berorientasi Obyek OR RPL-BO-TI0373 >= E OR (RPL & PBO >= E)"
+    },
+    {
+        "code": "TI0313",
+        "raw_text": "ManajemenProyekTeknologiIn- SKS tempuh (cid:62) 73 formasi",
+        "name": "orientasi Obyek",
+        "prereq": "ManajemenProyekTeknologiIn- SKS tempuh >= 73 formasi"
+    },
+    {
+        "code": "TI0323",
+        "raw_text": "Riset Teknologi Informasi SKS lulus (cid:62) 100 & BhsInd (cid:62) D 31",
+        "name": "Praktikum Rekayasa Perangkat",
+        "prereq": "Riset Teknologi Informasi SKS lulus >= 100 & BhsInd >= D 31"
+    },
+    {
+        "code": "TI0333",
+        "raw_text": "Kuliah Kerja Nyata SKS lulus (cid:62) 90 tanpa nilai E",
+        "name": "Kuliah Kerja Nyata",
+        "prereq": "SKS lulus >= 90 tanpa nilai E"
+    },
+    {
+        "code": "TI0353",
+        "raw_text": "Kerja Praktik SKS lulus (cid:62) 100",
+        "name": "Kerja Praktik",
+        "prereq": "SKS lulus >= 100"
+    },
+    {
+        "code": "TI0366",
+        "raw_text": "Skripsi SKS lulus (cid:62) 100 & RTI (cid:62) C",
+        "name": "Skripsi",
+        "prereq": "SKS lulus >= 100 & RTI >= C"
+    },
+    {
+        "code": "TI5013",
+        "raw_text": "Pola Desain Antarmuka Penggu- IMK (cid:62) C na",
+        "name": "",
+        "prereq": "Pola Desain Antarmuka Penggu- IMK >= C na"
+    },
+    {
+        "code": "TI5023",
+        "raw_text": "Desain Eksperimental SKS tempuh (cid:62) 70",
+        "name": "",
+        "prereq": "Desain Eksperimental SKS tempuh >= 70"
+    },
+    {
+        "code": "TI5033",
+        "raw_text": "Desain dan Evaluasi Antarmuka IMK (cid:62) D & Statistik (cid:62) D",
+        "name": "",
+        "prereq": "Desain dan Evaluasi Antarmuka IMK >= D & Statistik >= D"
+    },
+    {
+        "code": "TI4023",
+        "raw_text": "Pemodelan Proses Bisnis RPL (cid:62) C",
+        "name": "",
+        "prereq": "Pemodelan Proses Bisnis RPL >= C"
+    },
+    {
+        "code": "TI4033",
+        "raw_text": "Test Engineering RPL (cid:62) C",
+        "name": "",
+        "prereq": "Test Engineering RPL >= C"
+    },
+    {
+        "code": "TI6033",
+        "raw_text": "Internet of Things AlPro (cid:62) C & JarKom (cid:62) C",
+        "name": "",
+        "prereq": "Internet of Things AlPro >= C & JarKom >= C"
+    },
+    {
+        "code": "TI6043",
+        "raw_text": "Machine Learning AI (cid:62) C",
+        "name": "",
+        "prereq": "Machine Learning AI >= C"
+    },
+    {
+        "code": "TI6053",
+        "raw_text": "Jaringan Syaraf Tiruan AI (cid:62) C",
+        "name": "",
+        "prereq": "Jaringan Syaraf Tiruan AI >= C"
+    },
+    {
+        "code": "TI6063",
+        "raw_text": "Knowledge-Based System AI (cid:62) C",
+        "name": "",
+        "prereq": "Knowledge-Based System AI >= C"
+    },
+    {
+        "code": "TI6073",
+        "raw_text": "Pemrosesan Bahasa Natural SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Pemrosesan Bahasa Natural SKS tempuh >= 51"
+    },
+    {
+        "code": "TI6083",
+        "raw_text": "Pemrosesan Citra Digital SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Pemrosesan Citra Digital SKS tempuh >= 51"
+    },
+    {
+        "code": "TI6093",
+        "raw_text": "Pemrosesan Sinyal Digital SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Pemrosesan Sinyal Digital SKS tempuh >= 51"
+    },
+    {
+        "code": "TI6103",
+        "raw_text": "Game Engine SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Game Engine SKS tempuh >= 51"
+    },
+    {
+        "code": "TI6113",
+        "raw_text": "Pemrograman Perangkat Berge- PBO (cid:62) C OR RPL-BO (cid:62) C rak Berbasis Android",
+        "name": "",
+        "prereq": "Pemrograman Perangkat Berge- PBO >= C OR RPL-BO >= C rak Berbasis Android"
+    },
+    {
+        "code": "TI6123",
+        "raw_text": "Pemrograman Perangkat Berge- PBO (cid:62) C OR RPL-BO (cid:62) C rak Berbasis iOS",
+        "name": "",
+        "prereq": "Pemrograman Perangkat Berge- PBO >= C OR RPL-BO >= C rak Berbasis iOS"
+    },
+    {
+        "code": "TI6133",
+        "raw_text": "Pemrograman Perangkat Berge- PBO (cid:62) C OR RPL-BO (cid:62) C rak Berbasis Hybrid",
+        "name": "",
+        "prereq": "Pemrograman Perangkat Berge- PBO >= C OR RPL-BO >= C rak Berbasis Hybrid"
+    },
+    {
+        "code": "TI6143",
+        "raw_text": "Pemrograman Desktop StrukDat (cid:62) D",
+        "name": "",
+        "prereq": "Pemrograman Desktop StrukDat >= D"
+    },
+    {
+        "code": "TI6153",
+        "raw_text": "Pemrograman Web Lanjut ProgWeb (cid:62) C",
+        "name": "",
+        "prereq": "Pemrograman Web Lanjut ProgWeb >= C"
+    },
+    {
+        "code": "TI3013",
+        "raw_text": "Administrasi Basis Data SBD (cid:62) C & PrSBD (cid:62) C",
+        "name": "",
+        "prereq": "Administrasi Basis Data SBD >= C & PrSBD >= C"
+    },
+    {
+        "code": "TI3033",
+        "raw_text": "Data Warehouse SBD (cid:62) C & PrSBD (cid:62) C",
+        "name": "",
+        "prereq": "Data Warehouse SBD >= C & PrSBD >= C"
+    },
+    {
+        "code": "TI3043",
+        "raw_text": "Basis Data Terdistribusi SBD (cid:62) C 32",
+        "name": "",
+        "prereq": "Basis Data Terdistribusi SBD >= C 32"
+    },
+    {
+        "code": "TI3053",
+        "raw_text": "Keamanan Basis Data SBD (cid:62) C",
+        "name": "Keamanan Basis Data",
+        "prereq": "SBD >= C"
+    },
+    {
+        "code": "TI3063",
+        "raw_text": "AdministrasiBasisDataNonRe- SBD (cid:62) C lasional",
+        "name": "AdministrasiBasisDataNonRe-",
+        "prereq": "SBD >= C lasional"
+    },
+    {
+        "code": "TI8023",
+        "raw_text": "Enterprise Network InLAN (cid:62) C OR RS-TI0153 (cid:62) C & (belum pernah ambil BridgingSwitching-TIP463 OR BS-TIP463 (cid:54) D)",
+        "name": "lasional",
+        "prereq": "Enterprise Network InLAN >= C OR RS-TI0153 >= C & (belum pernah ambil BridgingSwitching-TIP463 OR BS-TIP463 <= D)"
+    },
+    {
+        "code": "TI8033",
+        "raw_text": "Cloud Infrastructure SKS lulus (cid:62) 51 & JarKom (cid:62) C & SO (cid:62) C",
+        "name": "Enterprise Network",
+        "prereq": "Cloud Infrastructure SKS lulus >= 51 & JarKom >= C & SO >= C"
+    },
+    {
+        "code": "TI8043",
+        "raw_text": "Pengantar Keamanan Jaringan JarKom (cid:62) C",
+        "name": "Cloud Infrastructure",
+        "prereq": "Pengantar Keamanan Jaringan JarKom >= C"
+    },
+    {
+        "code": "TI8053",
+        "raw_text": "Jaringan Nir Kabel InLAN (cid:62) D OR RS (cid:62) D",
+        "name": "Pengantar Keamanan Jaringan",
+        "prereq": "Jaringan Nir Kabel InLAN >= D OR RS >= D"
+    },
+    {
+        "code": "TI8063",
+        "raw_text": "Otomasi Jaringan JarKom (cid:62) C",
+        "name": "Jaringan Nir Kabel",
+        "prereq": "Otomasi Jaringan JarKom >= C"
+    },
+    {
+        "code": "TI8073",
+        "raw_text": "Teknologi WAN EN (cid:62) C",
+        "name": "Otomasi Jaringan",
+        "prereq": "Teknologi WAN EN >= C"
+    },
+    {
+        "code": "TI8083",
+        "raw_text": "Keamanan Jaringan PeKamJar (cid:62) E",
+        "name": "Teknologi WAN",
+        "prereq": "Keamanan Jaringan PeKamJar >= E"
+    },
+    {
+        "code": "TI9013",
+        "raw_text": "Algoritma Graf SKS tempuh (cid:62) 35",
+        "name": "",
+        "prereq": "Algoritma Graf SKS tempuh >= 35"
+    },
+    {
+        "code": "TI9023",
+        "raw_text": "Analisis Data Statistik Stat (cid:62) D",
+        "name": "",
+        "prereq": "Analisis Data Statistik Stat >= D"
+    },
+    {
+        "code": "TI9383",
+        "raw_text": "Analisis Proses Bisnis -",
+        "name": "",
+        "prereq": "Analisis Proses Bisnis -"
+    },
+    {
+        "code": "TI9463",
+        "raw_text": "Bahasa Inggris Informatika Lulus ICE",
+        "name": "",
+        "prereq": "Bahasa Inggris Informatika Lulus ICE"
+    },
+    {
+        "code": "TI9053",
+        "raw_text": "Competitive Programming Strukdat (cid:62) C",
+        "name": "",
+        "prereq": "Competitive Programming Strukdat >= C"
+    },
+    {
+        "code": "TI9393",
+        "raw_text": "Deep Learning JST (cid:62) C",
+        "name": "",
+        "prereq": "Deep Learning JST >= C"
+    },
+    {
+        "code": "TI9063",
+        "raw_text": "Desain Game SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Desain Game SKS tempuh >= 51"
+    },
+    {
+        "code": "TI9073",
+        "raw_text": "Digital Humanities SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Digital Humanities SKS tempuh >= 51"
+    },
+    {
+        "code": "TI9403",
+        "raw_text": "E-Commerce SKS tempuh (cid:62) 70",
+        "name": "",
+        "prereq": "E-Commerce SKS tempuh >= 70"
+    },
+    {
+        "code": "TI9413",
+        "raw_text": "E-Government SKS tempuh (cid:62) 70",
+        "name": "",
+        "prereq": "E-Government SKS tempuh >= 70"
+    },
+    {
+        "code": "TI9083",
+        "raw_text": "Game Audio SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Game Audio SKS tempuh >= 51"
+    },
+    {
+        "code": "TI9103",
+        "raw_text": "Grafika Game SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Grafika Game SKS tempuh >= 51"
+    },
+    {
+        "code": "TI9143",
+        "raw_text": "Kompresi Data SKS tempuh (cid:62) 51",
+        "name": "",
+        "prereq": "Kompresi Data SKS tempuh >= 51"
+    },
+    {
+        "code": "TI9153",
+        "raw_text": "Komunikasi Bisnis SKS tempuh (cid:62) 70 33",
+        "name": "",
+        "prereq": "Komunikasi Bisnis SKS tempuh >= 70 33"
+    },
+    {
+        "code": "TI9163",
+        "raw_text": "Kriptografi KaKom (cid:62) D",
+        "name": "Kriptografi",
+        "prereq": "KaKom >= D"
+    },
+    {
+        "code": "TI9373",
+        "raw_text": "Manajemen Kepemimpinan -",
+        "name": "Manajemen Kepemimpinan",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9423",
+        "raw_text": "Manajemen Konten Web SKS tempuh (cid:62) 35",
+        "name": "Manajemen Konten Web",
+        "prereq": "SKS tempuh >= 35"
+    },
+    {
+        "code": "TI9433",
+        "raw_text": "Pemrograman Berorientasi La- PBO (cid:62) C OR RPL-BO (cid:62) C yanan",
+        "name": "Pemrograman Berorientasi La-",
+        "prereq": "PBO >= C OR RPL-BO >= C yanan"
+    },
+    {
+        "code": "TI9475",
+        "raw_text": "Pengembangan Pribadi -",
+        "name": "yanan",
+        "prereq": "Pengembangan Pribadi -"
+    },
+    {
+        "code": "TI9233",
+        "raw_text": "Praktikum Keahlian Khusus - SKS tempuh (cid:62) 51 SAP",
+        "name": "Pengembangan Pribadi",
+        "prereq": "Praktikum Keahlian Khusus - SKS tempuh >= 51 SAP"
+    },
+    {
+        "code": "TI9473",
+        "raw_text": "Program Kreativitas mahasiswa -",
+        "name": "Praktikum Keahlian Khusus -",
+        "prereq": "Program Kreativitas mahasiswa -"
+    },
+    {
+        "code": "TI9489",
+        "raw_text": "Program Studi Mandiri 1 -",
+        "name": "SAP",
+        "prereq": "Program Studi Mandiri 1 -"
+    },
+    {
+        "code": "TI9502",
+        "raw_text": "Program Studi Mandiri 2 -",
+        "name": "Program Kreativitas mahasiswa",
+        "prereq": "Program Studi Mandiri 2 -"
+    },
+    {
+        "code": "TI9483",
+        "raw_text": "Proyek Informatika Merdeka -",
+        "name": "Program Studi Mandiri 1",
+        "prereq": "Proyek Informatika Merdeka -"
+    },
+    {
+        "code": "TI9253",
+        "raw_text": "Semantic Web ProgWeb (cid:62) C",
+        "name": "Program Studi Mandiri 2",
+        "prereq": "Semantic Web ProgWeb >= C"
+    },
+    {
+        "code": "TI9263",
+        "raw_text": "Sistem Informasi Geografis SKS tempuh (cid:62) 51",
+        "name": "Proyek Informatika Merdeka",
+        "prereq": "Sistem Informasi Geografis SKS tempuh >= 51"
+    },
+    {
+        "code": "TI9273",
+        "raw_text": "Sistem Pakar AI (cid:62) C",
+        "name": "Semantic Web",
+        "prereq": "Sistem Pakar AI >= C"
+    },
+    {
+        "code": "TI9283",
+        "raw_text": "Technopreneurship dan Manaje- SKS tempuh (cid:62) 70 men Inovasi",
+        "name": "Sistem Informasi Geografis",
+        "prereq": "Technopreneurship dan Manaje- SKS tempuh >= 70 men Inovasi"
+    },
+    {
+        "code": "TI9293",
+        "raw_text": "Teknik Animasi ProgWeb (cid:62) D",
+        "name": "Sistem Pakar",
+        "prereq": "Teknik Animasi ProgWeb >= D"
+    },
+    {
+        "code": "TI9443",
+        "raw_text": "Forensic Text SKS tempuh (cid:62) 51 & AI (cid:62) D",
+        "name": "Technopreneurship dan Manaje-",
+        "prereq": "Forensic Text SKS tempuh >= 51 & AI >= D"
+    },
+    {
+        "code": "TI9453",
+        "raw_text": "UX Writing dan Storytelling IMK (cid:62) D & SKS tempuh (cid:62) 70",
+        "name": "men Inovasi",
+        "prereq": "UX Writing dan Storytelling IMK >= D & SKS tempuh >= 70"
+    },
+    {
+        "code": "TI9333",
+        "raw_text": "Visualisasi Data SKS Tempuh (cid:62) 70",
+        "name": "Teknik Animasi",
+        "prereq": "Visualisasi Data SKS Tempuh >= 70"
+    }
+]

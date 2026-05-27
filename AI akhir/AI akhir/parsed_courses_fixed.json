@@ -1,0 +1,502 @@
+[
+    {
+        "code": "EL1133",
+        "name": "English for Going Global 3 3 EGG",
+        "prereq": ""
+    },
+    {
+        "code": "KE5012",
+        "name": "Bahasa Korea 2 2 BhsKor 2.7.6 Mata Kuliah dan Persyaratannya Hubungan antara satu mata kuliah dengan mata kuliah yang lain digambarkan oleh Tabel 2.11 dalam bentuk prasyarat pengambilan. Tabel tersebut dapat digunakan oleh",
+        "prereq": "mahasiswa maupun dosen wali sebagai acuan dalam menyusun rencana studi mahasis- wa."
+    },
+    {
+        "code": "MH1013",
+        "name": "Pendidikan Agama Kristen",
+        "prereq": "-"
+    },
+    {
+        "code": "MH1033",
+        "name": "Bahasa Indonesia",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0203",
+        "name": "Interaksi Manusia dan Komputer",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0012",
+        "name": "Teknologi Komputer",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0021",
+        "name": "Praktikum Teknologi Komputer Sedang ambil TeKom-TI0012",
+        "prereq": "OR TeKom >= E"
+    },
+    {
+        "code": "TI0033",
+        "name": "Matematika Teknik",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0043",
+        "name": "Logika Matematika",
+        "prereq": "-"
+    },
+    {
+        "code": "MH1083",
+        "name": "Pendidikan Kewarganegaraan",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0052",
+        "name": "Jaringan Komputer",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0061",
+        "name": "Praktikum Jaringan Komputer Sedang ambil JarKom-TI0052",
+        "prereq": "OR JarKom >= E"
+    },
+    {
+        "code": "TI0073",
+        "name": "Algoritma dan Pemrograman",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0082",
+        "name": "Praktikum Algoritma dan Pemrograman",
+        "prereq": "Sedang ambil AlPro-TI0073 OR AlPro >= E"
+    },
+    {
+        "code": "TI0093",
+        "name": "Matematika Diskrit",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0103",
+        "name": "Arsitektur dan Organisasi Komputer",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0113",
+        "name": "Statistik",
+        "prereq": "-"
+    },
+    {
+        "code": "TI0133",
+        "name": "Struktur Data AlPro \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI0141",
+        "name": "Praktikum Struktur Data Sedang ambil StrukDat-TI0133",
+        "prereq": "OR StrukDat >= E"
+    },
+    {
+        "code": "TI0153",
+        "name": "Infrastruktur LAN JarKom-TI0052 \u2a7e D & (Belum",
+        "prereq": "pernah ambil RR-TIP093 OR RR-TIP093 <= E)"
+    },
+    {
+        "code": "TI0161",
+        "name": "Praktikum Infrastruktur LAN Sedang ambil InLAN-TI0153 OR",
+        "prereq": "InLAN >= E OR RS-TI0153 >= E"
+    },
+    {
+        "code": "TI0173",
+        "name": "Sistem Basis Data",
+        "prereq": "SKS tempuh \u2a7e 30"
+    },
+    {
+        "code": "TI0181",
+        "name": "Praktikum Sistem Basis Data Sedang ambil SBD-TI0173 OR",
+        "prereq": "SBD >= E"
+    },
+    {
+        "code": "TI0193",
+        "name": "Riset Operasi",
+        "prereq": "SKS tempuh \u2a7e 30"
+    },
+    {
+        "code": "TI0213",
+        "name": "Sistem Operasi",
+        "prereq": "SKS tempuh \u2a7e 30"
+    },
+    {
+        "code": "MH1073",
+        "name": "Pendidikan Pancasila",
+        "prereq": "SKS Tempuh \u2a7e 40"
+    },
+    {
+        "code": "TI0243",
+        "name": "Pemrograman Web AlPro \u2a7e D & SBD \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI0251",
+        "name": "Praktikum Pemrograman Web Sedang ambil ProgWeb-TI0243",
+        "prereq": "OR ProgWeb-TI0243 >= E"
+    },
+    {
+        "code": "TI0263",
+        "name": "Kecerdasan Buatan",
+        "prereq": "SKS Tempuh \u2a7e 47"
+    },
+    {
+        "code": "TI0273",
+        "name": "Keamanan Komputer",
+        "prereq": "SKS Tempuh \u2a7e 47"
+    },
+    {
+        "code": "TI0302",
+        "name": "Etika Profesi Teknologi Informasi",
+        "prereq": "SKS Tempuh >= 47"
+    },
+    {
+        "code": "TI0373",
+        "name": "Rekayasa Perangkat Lunak Berorientasi Obyek",
+        "prereq": "StrukDat >= D"
+    },
+    {
+        "code": "TI0382",
+        "name": "Praktikum Rekayasa Perangkat Lunak Berorientasi Obyek",
+        "prereq": "Sedang ambil RPL-BO-TI0373 OR RPL-BO-TI0373 >= E OR (RPL & PBO >= E)"
+    },
+    {
+        "code": "TI0313",
+        "name": "Manajemen Proyek Teknologi Informasi",
+        "prereq": "SKS tempuh >= 73"
+    },
+    {
+        "code": "TI0323",
+        "name": "Riset Teknologi Informasi",
+        "prereq": "SKS lulus \u2a7e 100 & BhsInd \u2a7e D"
+    },
+    {
+        "code": "TI0333",
+        "name": "Kuliah Kerja Nyata",
+        "prereq": "SKS lulus \u2a7e 90 tanpa nilai E"
+    },
+    {
+        "code": "TI0353",
+        "name": "Kerja Praktik",
+        "prereq": "SKS lulus \u2a7e 100"
+    },
+    {
+        "code": "TI0366",
+        "name": "Skripsi",
+        "prereq": "SKS lulus \u2a7e 100 & RTI \u2a7e C"
+    },
+    {
+        "code": "TI5013",
+        "name": "Pola Desain Antarmuka Pengguna",
+        "prereq": "IMK >= C"
+    },
+    {
+        "code": "TI5023",
+        "name": "Desain Eksperimental",
+        "prereq": "SKS tempuh \u2a7e 70"
+    },
+    {
+        "code": "TI5033",
+        "name": "Desain dan Evaluasi Antarmuka IMK \u2a7e D & Statistik \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI4023",
+        "name": "Pemodelan Proses Bisnis RPL \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI4033",
+        "name": "Test Engineering RPL \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI6033",
+        "name": "Internet of Things AlPro \u2a7e C & JarKom \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI6043",
+        "name": "Machine Learning AI \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI6053",
+        "name": "Jaringan Syaraf Tiruan AI \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI6063",
+        "name": "Knowledge-Based System AI \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI6073",
+        "name": "Pemrosesan Bahasa Natural",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI6083",
+        "name": "Pemrosesan Citra Digital",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI6093",
+        "name": "Pemrosesan Sinyal Digital",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI6103",
+        "name": "Game Engine",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI6113",
+        "name": "Pemrograman Perangkat Bergerak Berbasis Android",
+        "prereq": "PBO >= C OR RPL-BO >= C"
+    },
+    {
+        "code": "TI6123",
+        "name": "Pemrograman Perangkat Bergerak Berbasis iOS",
+        "prereq": "PBO >= C OR RPL-BO >= C"
+    },
+    {
+        "code": "TI6133",
+        "name": "Pemrograman Perangkat Bergerak Berbasis Hybrid",
+        "prereq": "PBO >= C OR RPL-BO >= C"
+    },
+    {
+        "code": "TI6143",
+        "name": "Pemrograman Desktop StrukDat \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI6153",
+        "name": "Pemrograman Web Lanjut ProgWeb \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI3013",
+        "name": "Administrasi Basis Data SBD \u2a7e C & PrSBD \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI3033",
+        "name": "Data Warehouse SBD \u2a7e C & PrSBD \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI3043",
+        "name": "Basis Data Terdistribusi SBD \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI3053",
+        "name": "Keamanan Basis Data SBD \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI3063",
+        "name": "Administrasi Basis Data Non Relasional",
+        "prereq": "SBD >= C"
+    },
+    {
+        "code": "TI8023",
+        "name": "Enterprise Network InLAN \u2a7e C OR RS-TI0153",
+        "prereq": ">= C & (belum pernah ambil BridgingSwitching-TIP463 OR BS-TIP463 <= D)"
+    },
+    {
+        "code": "TI8033",
+        "name": "Cloud Infrastructure SKS lulus \u2a7e 51 & JarKom \u2a7e C",
+        "prereq": "& SO >= C"
+    },
+    {
+        "code": "TI8043",
+        "name": "Pengantar Keamanan Jaringan JarKom \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI8053",
+        "name": "Jaringan Nir Kabel InLAN \u2a7e D OR RS \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI8063",
+        "name": "Otomasi Jaringan JarKom \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI8073",
+        "name": "Teknologi WAN EN \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI8083",
+        "name": "Keamanan Jaringan PeKamJar \u2a7e E",
+        "prereq": ""
+    },
+    {
+        "code": "TI9013",
+        "name": "Algoritma Graf",
+        "prereq": "SKS tempuh \u2a7e 35"
+    },
+    {
+        "code": "TI9023",
+        "name": "Analisis Data Statistik Stat \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI9383",
+        "name": "Analisis Proses Bisnis",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9463",
+        "name": "Bahasa Inggris Informatika",
+        "prereq": "Lulus ICE"
+    },
+    {
+        "code": "TI9053",
+        "name": "Competitive Programming Strukdat \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI9393",
+        "name": "Deep Learning JST \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI9063",
+        "name": "Desain Game",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI9073",
+        "name": "Digital Humanities",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI9403",
+        "name": "E-Commerce",
+        "prereq": "SKS tempuh \u2a7e 70"
+    },
+    {
+        "code": "TI9413",
+        "name": "E-Government",
+        "prereq": "SKS tempuh \u2a7e 70"
+    },
+    {
+        "code": "TI9083",
+        "name": "Game Audio",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI9103",
+        "name": "Gra\ufb01ka Game",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI9143",
+        "name": "Kompresi Data",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI9153",
+        "name": "Komunikasi Bisnis",
+        "prereq": "SKS tempuh \u2a7e 70"
+    },
+    {
+        "code": "TI9163",
+        "name": "Kriptogra\ufb01 KaKom \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI9373",
+        "name": "Manajemen Kepemimpinan",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9423",
+        "name": "Manajemen Konten Web",
+        "prereq": "SKS tempuh \u2a7e 35"
+    },
+    {
+        "code": "TI9433",
+        "name": "Pemrograman Berorientasi Layanan",
+        "prereq": "PBO >= C OR RPL-BO >= C"
+    },
+    {
+        "code": "TI9475",
+        "name": "Pengembangan Pribadi",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9233",
+        "name": "Praktikum Keahlian Khusus - SAP",
+        "prereq": "SKS tempuh >= 51"
+    },
+    {
+        "code": "TI9473",
+        "name": "Program Kreativitas mahasiswa",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9489",
+        "name": "Program Studi Mandiri 1",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9502",
+        "name": "Program Studi Mandiri 2",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9483",
+        "name": "Proyek Informatika Merdeka",
+        "prereq": "-"
+    },
+    {
+        "code": "TI9253",
+        "name": "Semantic Web ProgWeb \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI9263",
+        "name": "Sistem Informasi Geogra\ufb01s",
+        "prereq": "SKS tempuh \u2a7e 51"
+    },
+    {
+        "code": "TI9273",
+        "name": "Sistem Pakar AI \u2a7e C",
+        "prereq": ""
+    },
+    {
+        "code": "TI9283",
+        "name": "Technopreneurship dan Manajemen Inovasi",
+        "prereq": "SKS tempuh >= 70"
+    },
+    {
+        "code": "TI9293",
+        "name": "Teknik Animasi ProgWeb \u2a7e D",
+        "prereq": ""
+    },
+    {
+        "code": "TI9443",
+        "name": "Forensic Text",
+        "prereq": "SKS tempuh \u2a7e 51 & AI \u2a7e D"
+    },
+    {
+        "code": "TI9453",
+        "name": "UX Writing dan Storytelling IMK \u2a7e D &",
+        "prereq": "SKS tempuh \u2a7e 70"
+    },
+    {
+        "code": "TI9333",
+        "name": "Visualisasi Data SKS Tempuh \u2a7e 70 Dosen Prodi Informatika. Meskipun demikian, prasyarat beberapa mata kuliah yang dikoordinasi oleh unit di luar Prodi Informatika, ditentukan oleh unit terkait. Sebagai contoh, mata kuliah KKN dikoordinasi oleh unit LPPM dan prasyarat mengikuti mata",
+        "prereq": "kuliah tersebut (SKS lulus >= 100 tanpa nilai E) ditentukan oleh unit LPPM dan berlaku bagi semua program studi di UKDW. Prasyarat \u201dSKS tempuh\u201d, ditentukan berdasarkan jumlah minimal SKS tempuh"
+    }
+]

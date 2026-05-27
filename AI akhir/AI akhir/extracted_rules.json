@@ -1,0 +1,112 @@
+[
+    [
+        [
+            [
+                "No.",
+                "Kode",
+                "Nama Mata Kuliah",
+                "SKS",
+                "Harga",
+                "Panggilan"
+            ],
+            [
+                "8\n9",
+                "EL1133\nKE5012",
+                "English for Going Global\nBahasa Korea",
+                "3\n2",
+                "3\n2",
+                "EGG\nBhsKor"
+            ]
+        ],
+        [
+            [
+                "No.",
+                "Kode",
+                "Nama Mata Kuliah",
+                "Prasyarat"
+            ],
+            [
+                "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14",
+                "MH1013\nMH1033\nTI0203\nTI0012\nTI0021\nTI0033\nTI0043\nMH1083\nTI0052\nTI0061\nTI0073\nTI0082\nTI0093\nTI0103",
+                "Pendidikan Agama Kristen\nBahasa Indonesia\nInteraksiManusiadanKomputer\nTeknologi Komputer\nPraktikum Teknologi Komputer\nMatematika Teknik\nLogika Matematika\nPendidikan Kewarganegaraan\nJaringan Komputer\nPraktikum Jaringan Komputer\nAlgoritma dan Pemrograman\nPraktikum Algoritma dan Pem-\nrograman\nMatematika Diskrit\nArsitektur dan Organisasi Kom-\nputer",
+                "-\n-\n-\n-\nSedang ambil TeKom-TI0012\nOR TeKom (cid:62) E\n-\n-\n-\n-\nSedang ambil JarKom-TI0052\nOR JarKom (cid:62) E\n-\nSedang ambil AlPro-TI0073 OR\nAlPro (cid:62) E\n-\n-"
+            ]
+        ]
+    ],
+    [
+        [
+            [
+                "No.",
+                "Kode",
+                "Nama Mata Kuliah",
+                "Prasyarat"
+            ],
+            [
+                "13\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33",
+                "TI0113\nTI0133\nTI0141\nTI0153\nTI0161\nTI0173\nTI0181\nTI0193\nTI0213\nMH1073\nTI0243\nTI0251\nTI0263\nTI0273\nTI0302\nTI0373\nTI0382\nTI0313\nTI0323",
+                "Statistik\nStruktur Data\nPraktikum Struktur Data\nInfrastruktur LAN\nPraktikum Infrastruktur LAN\nSistem Basis Data\nPraktikum Sistem Basis Data\nRiset Operasi\nSistem Operasi\nPendidikan Pancasila\nPemrograman Web\nPraktikum Pemrograman Web\nKecerdasan Buatan\nKeamanan Komputer\nEtika Profesi Teknologi Informa-\nsi\nRekayasa Perangkat Lunak Ber-\norientasi Obyek\nPraktikum Rekayasa Perangkat\nLunak Berorientasi Obyek\nManajemenProyekTeknologiIn-\nformasi\nRiset Teknologi Informasi",
+                "-\nAlPro (cid:62) D\nSedang ambil StrukDat-TI0133\nOR StrukDat (cid:62) E\nJarKom-TI0052 (cid:62) D & (Belum\npernah ambil RR-TIP093 OR\nRR-TIP093 (cid:54) E)\nSedangambilInLAN-TI0153OR\nInLAN (cid:62) E OR RS-TI0153 (cid:62) E\nSKS tempuh (cid:62) 30\nSedang ambil SBD-TI0173 OR\nSBD (cid:62) E\nSKS tempuh (cid:62) 30\nSKS tempuh (cid:62) 30\nSKS Tempuh (cid:62) 40\nAlPro (cid:62) D & SBD (cid:62) D\nSedang ambil ProgWeb-TI0243\nOR ProgWeb-TI0243 (cid:62) E\nSKS Tempuh (cid:62) 47\nSKS Tempuh (cid:62) 47\nSKS Tempuh (cid:62) 47\nStrukDat (cid:62) D\nSedang ambil RPL-BO-TI0373\nOR RPL-BO-TI0373 (cid:62) E OR\n(RPL & PBO (cid:62) E)\nSKS tempuh (cid:62) 73\nSKS lulus (cid:62) 100 & BhsInd (cid:62) D"
+            ]
+        ]
+    ],
+    [
+        [
+            [
+                "No.",
+                "Kode",
+                "Nama Mata Kuliah",
+                "Prasyarat"
+            ],
+            [
+                "34\n35\n36",
+                "TI0333\nTI0353\nTI0366",
+                "Kuliah Kerja Nyata\nKerja Praktik\nSkripsi",
+                "SKS lulus (cid:62) 90 tanpa nilai E\nSKS lulus (cid:62) 100\nSKS lulus (cid:62) 100 & RTI (cid:62) C"
+            ],
+            [
+                "37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57",
+                "TI5013\nTI5023\nTI5033\nTI4023\nTI4033\nTI6033\nTI6043\nTI6053\nTI6063\nTI6073\nTI6083\nTI6093\nTI6103\nTI6113\nTI6123\nTI6133\nTI6143\nTI6153\nTI3013\nTI3033\nTI3043",
+                "Pola Desain Antarmuka Penggu-\nna\nDesain Eksperimental\nDesain dan Evaluasi Antarmuka\nPemodelan Proses Bisnis\nTest Engineering\nInternet of Things\nMachine Learning\nJaringan Syaraf Tiruan\nKnowledge-Based System\nPemrosesan Bahasa Natural\nPemrosesan Citra Digital\nPemrosesan Sinyal Digital\nGame Engine\nPemrograman Perangkat Berge-\nrak Berbasis Android\nPemrograman Perangkat Berge-\nrak Berbasis iOS\nPemrograman Perangkat Berge-\nrak Berbasis Hybrid\nPemrograman Desktop\nPemrograman Web Lanjut\nAdministrasi Basis Data\nData Warehouse\nBasis Data Terdistribusi",
+                "IMK (cid:62) C\nSKS tempuh (cid:62) 70\nIMK (cid:62) D & Statistik (cid:62) D\nRPL (cid:62) C\nRPL (cid:62) C\nAlPro (cid:62) C & JarKom (cid:62) C\nAI (cid:62) C\nAI (cid:62) C\nAI (cid:62) C\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 51\nPBO (cid:62) C OR RPL-BO (cid:62) C\nPBO (cid:62) C OR RPL-BO (cid:62) C\nPBO (cid:62) C OR RPL-BO (cid:62) C\nStrukDat (cid:62) D\nProgWeb (cid:62) C\nSBD (cid:62) C & PrSBD (cid:62) C\nSBD (cid:62) C & PrSBD (cid:62) C\nSBD (cid:62) C"
+            ]
+        ]
+    ],
+    [
+        [
+            [
+                "No.",
+                "Kode",
+                "Nama Mata Kuliah",
+                "Prasyarat"
+            ],
+            [
+                "58\n59\n60\n61\n62\n63\n64\n65\n66",
+                "TI3053\nTI3063\nTI8023\nTI8033\nTI8043\nTI8053\nTI8063\nTI8073\nTI8083",
+                "Keamanan Basis Data\nAdministrasiBasisDataNonRe-\nlasional\nEnterprise Network\nCloud Infrastructure\nPengantar Keamanan Jaringan\nJaringan Nir Kabel\nOtomasi Jaringan\nTeknologi WAN\nKeamanan Jaringan",
+                "SBD (cid:62) C\nSBD (cid:62) C\nInLAN (cid:62) C OR RS-TI0153\n(cid:62) C & (belum pernah ambil\nBridgingSwitching-TIP463 OR\nBS-TIP463 (cid:54) D)\nSKS lulus (cid:62) 51 & JarKom (cid:62) C\n& SO (cid:62) C\nJarKom (cid:62) C\nInLAN (cid:62) D OR RS (cid:62) D\nJarKom (cid:62) C\nEN (cid:62) C\nPeKamJar (cid:62) E"
+            ],
+            [
+                "67\n68\n69\n70\n71\n72\n73\n74\n75\n76\n77\n78\n79\n80",
+                "TI9013\nTI9023\nTI9383\nTI9463\nTI9053\nTI9393\nTI9063\nTI9073\nTI9403\nTI9413\nTI9083\nTI9103\nTI9143\nTI9153",
+                "Algoritma Graf\nAnalisis Data Statistik\nAnalisis Proses Bisnis\nBahasa Inggris Informatika\nCompetitive Programming\nDeep Learning\nDesain Game\nDigital Humanities\nE-Commerce\nE-Government\nGame Audio\nGrafika Game\nKompresi Data\nKomunikasi Bisnis",
+                "SKS tempuh (cid:62) 35\nStat (cid:62) D\n-\nLulus ICE\nStrukdat (cid:62) C\nJST (cid:62) C\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 70\nSKS tempuh (cid:62) 70\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 51\nSKS tempuh (cid:62) 70"
+            ]
+        ]
+    ],
+    [
+        [
+            [
+                "No.",
+                "Kode",
+                "Nama Mata Kuliah",
+                "Prasyarat"
+            ],
+            [
+                "81\n82\n83\n84\n85\n86\n87\n88\n89\n90\n91\n92\n93\n94\n95\n96\n97\n98",
+                "TI9163\nTI9373\nTI9423\nTI9433\nTI9475\nTI9233\nTI9473\nTI9489\nTI9502\nTI9483\nTI9253\nTI9263\nTI9273\nTI9283\nTI9293\nTI9443\nTI9453\nTI9333",
+                "Kriptografi\nManajemen Kepemimpinan\nManajemen Konten Web\nPemrograman Berorientasi La-\nyanan\nPengembangan Pribadi\nPraktikum Keahlian Khusus -\nSAP\nProgram Kreativitas mahasiswa\nProgram Studi Mandiri 1\nProgram Studi Mandiri 2\nProyek Informatika Merdeka\nSemantic Web\nSistem Informasi Geografis\nSistem Pakar\nTechnopreneurship dan Manaje-\nmen Inovasi\nTeknik Animasi\nForensic Text\nUX Writing dan Storytelling\nVisualisasi Data",
+                "KaKom (cid:62) D\n-\nSKS tempuh (cid:62) 35\nPBO (cid:62) C OR RPL-BO (cid:62) C\n-\nSKS tempuh (cid:62) 51\n-\n-\n-\n-\nProgWeb (cid:62) C\nSKS tempuh (cid:62) 51\nAI (cid:62) C\nSKS tempuh (cid:62) 70\nProgWeb (cid:62) D\nSKS tempuh (cid:62) 51 & AI (cid:62) D\nIMK (cid:62) D & SKS tempuh (cid:62) 70\nSKS Tempuh (cid:62) 70"
+            ]
+        ]
+    ]
+]
